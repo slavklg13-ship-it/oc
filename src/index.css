@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #f8f9ff;
+  --color-surface-dim: #cbdbf5;
+  --color-surface-bright: #f8f9ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #eff4ff;
+  --color-surface-container: #e5eeff;
+  --color-surface-container-high: #dce9ff;
+  --color-surface-container-highest: #d3e4fe;
+  
+  --color-on-surface: #0b1c30;
+  --color-on-surface-variant: #45464d;
+  
+  --color-primary: #000000;
+  --color-primary-container: #131b2e;
+  --color-on-primary-container: #7c839b;
+  
+  --color-secondary: #0051d5;
+  --color-secondary-container: #316bf3;
+  
+  --color-tertiary-fixed-dim: #4edea3;
+  
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .font-h1 {
+    @apply text-[32px] font-bold leading-[40px] tracking-[-0.02em];
+  }
+  .font-h2 {
+    @apply text-[24px] font-semibold leading-[32px] tracking-[-0.01em];
+  }
+  .font-h3 {
+    @apply text-[20px] font-semibold leading-[28px];
+  }
+  .font-body-lg {
+    @apply text-[16px] font-normal leading-[24px];
+  }
+  .font-body-md {
+    @apply text-[14px] font-normal leading-[20px];
+  }
+  .font-data-mono {
+    @apply text-[13px] font-medium leading-[18px] tracking-[0.01em];
+  }
+  .font-label-caps {
+    @apply text-[12px] font-bold leading-[16px] tracking-[0.05em] uppercase;
+  }
+  .font-status-badge {
+    @apply text-[12px] font-semibold leading-[12px];
+  }
+}
